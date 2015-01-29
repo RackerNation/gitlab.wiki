@@ -12,6 +12,9 @@ $git remote add origin <url-of-remote-repository>
 ### Verifies the new remote URL
 git remote -v
 
+### setup ssh key for github
+steps are here: https://help.github.com/articles/generating-ssh-keys/
+
 ### Pushes the changes in your local repository up to the remote repository you specified as the origin
 ### -u: set the upstream for the first push
 $git push -u origin master
